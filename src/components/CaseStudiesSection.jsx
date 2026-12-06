@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CASE_STUDIES } from '../data/portfolioData';
 import {
-  Github,
   CheckCircle2,
   Target,
   Compass,
@@ -10,15 +9,14 @@ import {
   Award,
   Smartphone,
   ArrowUpRight,
-  Lock,
 } from 'lucide-react';
 
 export default function CaseStudiesSection() {
   const [activeTabByStudy, setActiveTabByStudy] = useState({
-    focusace: 'architecture',
-    'pantry-call': 'architecture',
-    'civic-sih': 'architecture',
-    'llm-eval-studio': 'architecture',
+    focusace: 'marketGap',
+    'pantry-call': 'marketGap',
+    'civic-sih': 'marketGap',
+    'llm-eval-studio': 'marketGap',
   });
 
   const handleTabChange = (studyId, tabKey) => {
@@ -29,10 +27,10 @@ export default function CaseStudiesSection() {
   };
 
   const tabs = [
-    { key: 'marketGap', label: 'Market Opportunity', icon: Target },
-    { key: 'strategy', label: 'Product Strategy', icon: Compass },
-    { key: 'architecture', label: 'Systems Architecture', icon: Cpu },
-    { key: 'proof', label: 'Delivery & Impact', icon: Award },
+    { key: 'marketGap', label: 'Problem', icon: Target },
+    { key: 'strategy', label: 'Strategy', icon: Compass },
+    { key: 'architecture', label: 'Architecture', icon: Cpu },
+    { key: 'proof', label: 'Outcome', icon: Award },
   ];
 
   return (
@@ -49,7 +47,7 @@ export default function CaseStudiesSection() {
             </h2>
           </div>
           <p className="text-sm text-neutral-600 max-w-md leading-relaxed">
-            From initial user research and Figma wireframes to high-concurrency cloud systems and live store deployment.
+            From product scoping and architecture design to Google Play launches and automated AI evaluation tooling.
           </p>
         </div>
 
@@ -65,7 +63,7 @@ export default function CaseStudiesSection() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: idx * 0.08 }}
-                className="p-6 sm:p-10 rounded-3xl bg-neutral-50/70 border border-neutral-200/80 hover:border-neutral-300 shadow-xs hover:shadow-md transition-all duration-200"
+                className="p-6 sm:p-10 rounded-3xl bg-neutral-50/70 border border-neutral-200/80 hover:border-neutral-300 shadow-soft hover:shadow-soft-md transition-all duration-200"
               >
                 {/* Header row with Title and Live Links */}
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-neutral-200">
@@ -84,41 +82,21 @@ export default function CaseStudiesSection() {
                     </p>
                   </div>
 
-                  {/* Actions: Google Play Store or GitHub (Strictly NO GitHub for private organization apps) */}
-                  <div className="flex flex-wrap items-center gap-2.5 shrink-0">
-                    {study.playStoreUrl && (
+                  {/* Actions: Show ONLY Google Play app link button for the 2 published apps; no buttons or links on other cards */}
+                  {study.playStoreUrl && (
+                    <div className="flex flex-wrap items-center gap-2.5 shrink-0">
                       <a
                         href={study.playStoreUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="px-4 py-2.5 rounded-full bg-neutral-950 hover:bg-[#FFD91A] hover:text-black text-white text-xs font-medium tracking-tight shadow-xs transition-colors flex items-center gap-1.5"
+                        className="px-4 py-2.5 rounded-full bg-neutral-950 hover:bg-[#FFD91A] hover:text-black text-white text-xs font-medium tracking-tight shadow-soft transition-colors flex items-center gap-1.5"
                       >
                         <Smartphone size={13} />
                         <span>Google Play Store</span>
                         <ArrowUpRight size={13} />
                       </a>
-                    )}
-
-                    {study.githubUrl && !study.isPrivateRepo && (
-                      <a
-                        href={study.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="px-4 py-2.5 rounded-full bg-white hover:bg-neutral-100 text-neutral-800 border border-neutral-200 text-xs font-medium tracking-tight transition-colors flex items-center gap-1.5"
-                      >
-                        <Github size={13} />
-                        <span>GitHub Repository</span>
-                        <ArrowUpRight size={13} />
-                      </a>
-                    )}
-
-                    {study.isPrivateRepo && (
-                      <span className="px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-500 border border-neutral-200/60 text-xs font-medium flex items-center gap-1.5 select-none">
-                        <Lock size={11} className="text-neutral-400" />
-                        <span>Private Organization Repo</span>
-                      </span>
-                    )}
-                  </div>
+                    </div>
+                  )}
                 </div>
 
                 {/* 4-Tab Interactive Switcher */}

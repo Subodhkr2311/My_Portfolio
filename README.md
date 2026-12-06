@@ -1,30 +1,28 @@
-# Subodh Kumar — Portfolio
+# Subodh Kumar | Portfolio
 
-> **Software Engineer · Product & Systems Architecture**  
-> An ultra-sleek, modern portfolio showcasing production engineering, technical product ownership, and systems architecture.
+> **Software Engineer · Product Ownership & AI Evaluation**  
+> Personal portfolio built with React 18, Vite, Tailwind CSS, and Framer Motion.
 
 ---
 
-## ⚡ Overview
-
-A high-performance personal portfolio built with React 18, Vite, Tailwind CSS, and Framer Motion. Engineered with clean geometric typography (**Plus Jakarta Sans**), smooth glassmorphism, warm ambient glow, and responsive design.
+## Overview
 
 ### Key Sections
-1. **Overview & Hero**: High-impact introduction highlighting hands-on engineering, product ownership, and systems architecture.
-2. **Measurable Outcomes**: Audited production metrics across mobile releases, cross-functional leadership, and cloud backends.
+1. **Overview & Hero**: Introduction covering software and mobile engineering, 0-to-1 product ownership, and AI post-training evaluation.
+2. **Measurable Outcomes**: Verified metrics across Google Play releases, 1,000+ audited tasks, client Android APKs, Smart India Hackathon internal round wins, and academic record.
 3. **Featured Case Studies**:
-   - **FocusAce**: Distraction-free habit engine shipped to Google Play Store (`io.webel.genmoksha`).
-   - **Pantry Call**: Corporate order queue and dispatch platform on Google Play Store (`com.webelio.pantry`).
-   - **Civic Issue Resolution Platform**: Smart India Hackathon 1st Rank winning platform with spatial clustering.
-   - **LLM Evaluation Studio & SFT Harness**: Independent research framework for post-training benchmark evaluation and hallucination detection.
-4. **The 6-Stage Process**: Interactive SDLC lifecycle from problem discovery through store deployment.
-5. **Career History**: Professional experience at Ethara AI, Webel.io Digitals, and Hoffero.
-6. **Services & Education**: Consulting capabilities, B.Tech CSE (88.8% aggregate, GD Goenka University), and honors.
-7. **Contact**: Streamlined direct inquiry channels (Email, LinkedIn, GitHub).
+   - **FocusAce**: Privacy-first offline focus launcher live on Google Play (`io.webel.genmoksha`).
+   - **Pantry Call**: Multi-role workplace service request app live on Google Play (`com.webelio.pantry`).
+   - **Civic Issue Management System**: Smart India Hackathon 2025 (SIH25031) 1st place internal round Android application.
+   - **LLM SFT & Eval Studio**: Zero-GPU SFT fine-tuning and automated evaluation harness with defense-in-depth security.
+4. **The 6-Stage Process**: Engineering lifecycle from product discovery and PRDs to Google Play and cloud deployment.
+5. **Work Experience**: Experience at Ethara AI, Webel.io Digitals by Sedawk Dynamics, Hoffero, and GD Goenka University.
+6. **Capabilities, Education & Honours**: Technical capabilities, B.Tech CSE (8.88 CGPA / 88.8%, GD Goenka University), SIH internal round wins, and certifications.
+7. **Contact**: Direct channels (Email, LinkedIn, GitHub) and mail client inquiry composer.
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Framework**: React 18
 - **Bundler & Tooling**: Vite
@@ -35,21 +33,16 @@ A high-performance personal portfolio built with React 18, Vite, Tailwind CSS, a
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
-# Install dependencies
 npm install
-
-# Start local development server
 npm run dev
-
-# Build for production
 npm run build
 ```
 
 ---
 
-## 📄 License
+## License
 
 MIT License © 2026 Subodh Kumar. All rights reserved.

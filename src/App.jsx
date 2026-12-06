@@ -31,7 +31,7 @@ export default function App() {
   return (
     <div className="min-h-screen bg-white text-neutral-900 selection:bg-[#FFD91A] selection:text-black font-sans antialiased overflow-x-hidden">
       {/* Centered Floating Pill Navigation */}
-      <Navbar onOpenContact={() => handleSelectService('', '')} />
+      <Navbar />
 
       {/* Main Content Workspace */}
       <main>

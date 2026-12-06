@@ -18,7 +18,7 @@ export default function ExperienceSection() {
             </h2>
           </div>
           <p className="text-sm text-neutral-600 max-w-md leading-relaxed">
-            Directing engineering teams, architecting cloud systems, and delivering user-facing applications.
+            Shipping mobile products, serverless webhook pipelines, university systems architecture, and LLM evaluation workflows.
           </p>
         </div>
 
@@ -31,7 +31,7 @@ export default function ExperienceSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.35, delay: idx * 0.08 }}
-              className="p-6 sm:p-9 rounded-3xl bg-neutral-50/70 border border-neutral-200/80 hover:border-neutral-300 shadow-xs hover:shadow-md transition-all duration-200"
+              className="p-6 sm:p-9 rounded-3xl bg-neutral-50/70 border border-neutral-200/80 hover:border-neutral-300 shadow-soft hover:shadow-soft-md transition-all duration-200"
             >
               {/* Header row */}
               <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-3 pb-5 border-b border-neutral-200">
@@ -52,7 +52,7 @@ export default function ExperienceSection() {
                 </div>
 
                 <div className="shrink-0">
-                  <span className="text-xs font-semibold text-neutral-800 bg-white border border-neutral-200 px-3.5 py-1.5 rounded-full inline-block shadow-xs">
+                  <span className="text-xs font-semibold text-neutral-800 bg-white border border-neutral-200 px-3.5 py-1.5 rounded-full inline-block shadow-soft">
                     {exp.metrics}
                   </span>
                 </div>

@@ -64,7 +64,7 @@ export default function SdlcBlueprintSection() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -10 }}
             transition={{ duration: 0.2 }}
-            className="p-6 sm:p-10 rounded-3xl bg-white border border-neutral-200/80 shadow-xs"
+            className="p-6 sm:p-10 rounded-3xl bg-white border border-neutral-200/80 shadow-soft"
           >
             <div className="max-w-4xl space-y-4">
               <div className="flex items-center gap-2">
@@ -84,7 +84,7 @@ export default function SdlcBlueprintSection() {
                 {SDLC_STAGES[activeStep].description}
               </p>
 
-              <div className="pt-5 border-t border-neutral-150 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="pt-5 border-t border-neutral-200/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>
                   <span className="text-xs font-mono uppercase tracking-wider text-neutral-400 block mb-1">
                     Deliverables &amp; Outcomes

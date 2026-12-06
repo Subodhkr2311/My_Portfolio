@@ -1,14 +1,14 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { KEY_METRICS } from '../data/portfolioData';
-import { Award, Smartphone, Users, GraduationCap, Server, Briefcase } from 'lucide-react';
+import { Award, Smartphone, Users, GraduationCap, Server, CheckSquare } from 'lucide-react';
 
 const METRIC_ICONS = {
   apps: Smartphone,
-  engineers: Users,
-  clients: Briefcase,
+  tasks: CheckSquare,
+  team: Users,
+  clients: Server,
   hackathon: Award,
-  functions: Server,
   gpa: GraduationCap,
 };
 
@@ -27,7 +27,7 @@ export default function MetricsHud() {
             </h2>
           </div>
           <p className="text-sm text-neutral-600 max-w-md leading-relaxed">
-            Quantifiable results across cross-functional leadership, cloud infrastructure, and mobile store releases.
+            Verified outcomes across Google Play launches, client Android builds, AI evaluation workflows, and academics.
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export default function MetricsHud() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.35, delay: idx * 0.05 }}
-                className="p-6 sm:p-7 rounded-3xl bg-white border border-neutral-200/80 shadow-xs hover:shadow-md hover:border-neutral-300 transition-all duration-200 flex flex-col justify-between group"
+                className="p-6 sm:p-7 rounded-3xl bg-white border border-neutral-200/80 shadow-soft hover:shadow-soft-md hover:border-neutral-300 transition-all duration-200 flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">

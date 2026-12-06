@@ -34,7 +34,7 @@ export default function HeroSection() {
           className="max-w-2xl mb-4 sm:mb-5"
         >
           <span className="text-xs sm:text-sm font-semibold tracking-wide uppercase text-neutral-500">
-            Software Engineering &bull; Product Ownership &bull; Systems Architecture
+            Software Engineering &bull; Product Ownership &bull; AI Evaluation
           </span>
         </motion.div>
 
@@ -59,7 +59,7 @@ export default function HeroSection() {
         >
           <div className="lg:col-span-8 space-y-6">
             <p className="text-lg sm:text-2xl text-neutral-700 font-normal leading-relaxed max-w-3xl">
-              An engineer who bridges customer discovery, systems architecture, and production code. I take products from initial problem validation to scalable cloud backends and live mobile store releases.
+              A product-minded Software Engineer bridging product discovery, systems architecture, and production code. I ship 0-to-1 mobile apps to Google Play and scale frontier LLM evaluation workflows.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 pt-2">
@@ -87,18 +87,18 @@ export default function HeroSection() {
                 2
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-neutral-900">Live Store Apps</h4>
-                <p className="text-xs text-neutral-500">FocusAce &amp; Pantry Call on Google Play</p>
+                <h4 className="text-sm font-semibold text-neutral-900">Google Play Apps</h4>
+                <p className="text-xs text-neutral-500">FocusAce &amp; Pantry Call owned 0-to-1</p>
               </div>
             </div>
 
             <div className="p-4 rounded-2xl bg-neutral-50/90 border border-neutral-200/80 shadow-xs flex items-center gap-3.5">
-              <div className="w-10 h-10 rounded-xl bg-[#FFD91A] text-black flex items-center justify-center font-bold text-sm shrink-0">
-                25
+              <div className="w-10 h-10 rounded-xl bg-[#FFD91A] text-black flex items-center justify-center font-bold text-xs shrink-0">
+                1K+
               </div>
               <div>
-                <h4 className="text-sm font-semibold text-neutral-900">Engineers Directed</h4>
-                <p className="text-xs text-neutral-500">Frontier LLM post-training evaluation team</p>
+                <h4 className="text-sm font-semibold text-neutral-900">Tasks Evaluated</h4>
+                <p className="text-xs text-neutral-500">Coding &amp; agentic audits across a 25-member team</p>
               </div>
             </div>
           </div>
@@ -116,7 +116,7 @@ export default function HeroSection() {
               </h3>
             </div>
             <p className="text-xs sm:text-sm text-neutral-500 max-w-md">
-              Combining hands-on programming with structured PRD planning and resilient cloud systems design.
+              Combining hands-on engineering with structured PRDs, interactive flows, and verifiable system design.
             </p>
           </div>
 

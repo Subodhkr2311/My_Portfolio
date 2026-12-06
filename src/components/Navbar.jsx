@@ -40,9 +40,9 @@ export default function Navbar() {
   };
 
   return (
-    <nav className="fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 z-50 w-full max-w-fit px-4 pointer-events-auto">
+    <nav className="fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 z-50 max-w-[calc(100vw-1.5rem)] px-2 sm:px-4 pointer-events-auto">
       {/* Centered Floating Pill Navigation (Clean & Formal) */}
-      <div className="bg-neutral-950/90 backdrop-blur-xl border border-white/10 rounded-full p-1.5 shadow-[0_12px_36px_rgba(0,0,0,0.22)] flex items-center gap-1 sm:gap-1.5 transition-all">
+      <div className="bg-neutral-950/90 backdrop-blur-xl border border-white/10 rounded-full p-1.5 shadow-[0_12px_36px_rgba(0,0,0,0.22)] flex items-center gap-1 sm:gap-1.5 overflow-x-auto no-scrollbar transition-all">
         {navItems.map((item) => {
           const isActive = activeSection === item.id;
 

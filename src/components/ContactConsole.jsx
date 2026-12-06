@@ -1,13 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import {
-  Send,
   Mail,
   Linkedin,
   Github,
-  CheckCircle2,
   ExternalLink,
-  Loader2,
   ArrowRight,
+  Copy,
+  Check,
 } from 'lucide-react';
 import { PERSONAL_INFO } from '../data/portfolioData';
 
@@ -19,29 +18,53 @@ export default function ContactConsole({ selectedService, prefilledCode, onClear
     service: '',
     message: '',
   });
-  const [status, setStatus] = useState('idle'); // 'idle' | 'transmitting' | 'sent'
-  const [receiptCode, setReceiptCode] = useState('');
+  const [status, setStatus] = useState('idle'); // 'idle' | 'ready'
+  const [copied, setCopied] = useState(false);
 
   useEffect(() => {
     if (selectedService) {
       setFormData((prev) => ({
         ...prev,
         service: selectedService,
-        message: prev.message || `Hi Subodh, I would like to consult with you regarding ${selectedService} (${prefilledCode || 'INQUIRY'}).`,
+        message: prev.message || `Hi Subodh, I would like to discuss ${selectedService} (${prefilledCode || 'INQUIRY'}).`,
       }));
     }
   }, [selectedService, prefilledCode]);
+
+  const buildMailtoHref = () => {
+    const subject = encodeURIComponent(
+      formData.service
+        ? `Portfolio Inquiry: ${formData.service} (${formData.name})`
+        : `Portfolio Inquiry from ${formData.name}`
+    );
+    const bodyLines = [
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      formData.company ? `Organization / Role: ${formData.company}` : null,
+      formData.service ? `Topic: ${formData.service}` : null,
+      '',
+      formData.message || 'Hi Subodh, I would like to connect regarding a role or project.',
+    ].filter((line) => line !== null);
+
+    return `mailto:${PERSONAL_INFO.email}?subject=${subject}&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+  };
 
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!formData.name || !formData.email) return;
 
-    setStatus('transmitting');
-    setTimeout(() => {
-      const code = `SK-${Math.floor(100000 + Math.random() * 900000)}`;
-      setReceiptCode(code);
-      setStatus('sent');
-    }, 600);
+    window.location.href = buildMailtoHref();
+    setStatus('ready');
+  };
+
+  const handleCopyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(PERSONAL_INFO.email);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
   };
 
   const handleReset = () => {
@@ -64,7 +87,7 @@ export default function ContactConsole({ selectedService, prefilledCode, onClear
             </h2>
           </div>
           <p className="text-sm text-neutral-600 max-w-md leading-relaxed">
-            Reach out directly for Technical Product Management roles, mobile systems architecture, or full-stack engineering.
+            Reach out directly for Software Engineering, Product Management, Mobile Development, or AI Evaluation roles.
           </p>
         </div>
 
@@ -150,37 +173,47 @@ export default function ContactConsole({ selectedService, prefilledCode, onClear
           {/* Right Column: Sleek Contact Form */}
           <div className="lg:col-span-7">
             <div className="p-6 sm:p-9 rounded-3xl bg-neutral-50/70 border border-neutral-200/80 shadow-xs">
-              {status === 'sent' ? (
+              {status === 'ready' ? (
                 <div className="py-8 text-center space-y-4">
                   <div className="w-14 h-14 rounded-full bg-[#D0F030] text-black mx-auto flex items-center justify-center font-bold text-xl">
                     ✓
                   </div>
 
                   <h3 className="text-2xl font-display font-bold text-neutral-950">
-                    Message Sent
+                    Email Draft Prepared
                   </h3>
 
-                  <p className="text-sm text-neutral-600 max-w-sm mx-auto leading-relaxed">
-                    Thank you, <strong className="text-neutral-900">{formData.name}</strong>. Your note has been received and I will follow up shortly.
+                  <p className="text-sm text-neutral-600 max-w-md mx-auto leading-relaxed">
+                    Thank you, <strong className="text-neutral-900">{formData.name}</strong>. Your default mail client was opened with a pre-filled draft to{' '}
+                    <span className="font-medium text-neutral-900">{PERSONAL_INFO.email}</span>.
                   </p>
 
-                  <div className="p-4 rounded-2xl bg-white border border-neutral-200/80 max-w-xs mx-auto text-xs font-mono text-left space-y-1">
-                    <div className="flex justify-between text-neutral-500">
-                      <span>Ref ID:</span>
-                      <span className="font-semibold text-neutral-900">{receiptCode}</span>
-                    </div>
-                    <div className="flex justify-between text-neutral-500">
-                      <span>Status:</span>
-                      <span className="text-[#F04400] font-semibold">Delivered</span>
-                    </div>
-                  </div>
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <a
+                      href={buildMailtoHref()}
+                      className="px-5 py-2.5 rounded-full bg-neutral-950 text-white font-medium text-xs hover:bg-[#FFD91A] hover:text-black transition-colors inline-flex items-center gap-1.5"
+                    >
+                      <Mail size={13} />
+                      <span>Open Email Client</span>
+                    </a>
 
-                  <button
-                    onClick={handleReset}
-                    className="mt-4 px-6 py-2.5 rounded-full bg-neutral-900 text-white font-medium text-xs hover:bg-neutral-800 transition-colors"
-                  >
-                    Send another note &rarr;
-                  </button>
+                    <button
+                      type="button"
+                      onClick={handleCopyEmail}
+                      className="px-5 py-2.5 rounded-full bg-white border border-neutral-200 text-neutral-800 font-medium text-xs hover:bg-neutral-100 transition-colors inline-flex items-center gap-1.5"
+                    >
+                      {copied ? <Check size={13} /> : <Copy size={13} />}
+                      <span>{copied ? 'Email Copied' : 'Copy Email Address'}</span>
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={handleReset}
+                      className="px-5 py-2.5 rounded-full bg-neutral-100 text-neutral-700 font-medium text-xs hover:bg-neutral-200 transition-colors"
+                    >
+                      Compose another &rarr;
+                    </button>
+                  </div>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
@@ -257,20 +290,10 @@ export default function ContactConsole({ selectedService, prefilledCode, onClear
 
                   <button
                     type="submit"
-                    disabled={status === 'transmitting'}
                     className="w-full py-3.5 px-6 rounded-full bg-neutral-950 hover:bg-[#FFD91A] hover:text-black text-white font-medium text-sm tracking-tight transition-all duration-200 flex items-center justify-center gap-2 group shadow-sm"
                   >
-                    {status === 'transmitting' ? (
-                      <>
-                        <Loader2 size={16} className="animate-spin" />
-                        <span>Sending message...</span>
-                      </>
-                    ) : (
-                      <>
-                        <span>Send Message</span>
-                        <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
-                      </>
-                    )}
+                    <span>Compose Email</span>
+                    <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
                   </button>
                 </form>
               )}

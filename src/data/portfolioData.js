@@ -1,12 +1,13 @@
 /**
- * SUBODH KUMAR — PROFESSIONAL DATA LEDGER
- * Unified profile: Engineering depth, Technical Product Ownership & Systems Architecture.
+ * SUBODH KUMAR | VERIFIED PORTFOLIO DATA
+ * Grounded strictly in verified experience, shipped Google Play apps, and projects.
  */
 
 export const PERSONAL_INFO = {
   name: "Subodh Kumar",
-  title: "Software Engineer · Product & Systems Architecture",
-  tagline: "Hands-on engineer bridging customer discovery, systems architecture, and production code to ship scalable mobile and cloud products.",
+  title: "Software Engineer · Product Ownership & AI Evaluation",
+  tagline:
+    "Product-minded Software Engineer (B.Tech CSE, 8.88 CGPA) bridging product discovery, systems architecture, and production engineering, from 0-to-1 Google Play launches to large-scale LLM evaluation workflows.",
   email: "shiv515950@gmail.com",
   linkedin: "https://www.linkedin.com/in/subodh-kumar-7a4596316/",
   github: "https://github.com/Subodhkr2311",
@@ -15,39 +16,42 @@ export const PERSONAL_INFO = {
 export const CORE_DISCIPLINES = [
   {
     id: "engineering",
-    title: "Software Engineering",
-    tagline: "Production Code & Store Releases",
-    summary: "Hands-on developer shipping clean, maintainable, and high-performance code across Flutter, Dart, Node.js, Python, and React. Delivered 2 live apps to the Google Play Store with 100% crash-free rollout.",
+    title: "Software & Mobile Engineering",
+    tagline: "Production Code & Google Play Releases",
+    summary:
+      "Hands-on engineer shipping reliable mobile and backend software across Flutter, Dart, Android (Java, XML, Jetpack Compose), Python, Node.js, and React. Delivered two live apps to the Google Play Store and converted 10+ client websites into production Android APKs.",
     highlights: [
-      "Cross-platform Flutter & Dart applications with clean separation of concerns",
-      "Event-driven serverless backends with Node.js and Firebase Cloud Functions",
-      "Containerized Python evaluation environments with Docker and automated testing",
+      "Flutter and Jetpack Compose UI apps integrated with Firebase and local persistence",
+      "Native Android (Java, XML, MVVM) clients with RBAC and Google Maps integration",
+      "Serverless Node.js Firebase Cloud Functions and Python FastAPI backends",
     ],
-    badge: "Hands-on Code",
+    badge: "Hands-On Code",
   },
   {
     id: "tpm",
-    title: "Technical Product Management",
-    tagline: "Discovery, PRDs & Sprint Velocity",
-    summary: "Translating ambiguous business goals into granular engineering specs, interactive Figma flows, and measurable sprint milestones. Aligning technical trade-offs with business ROI.",
+    title: "Product Ownership & Strategy",
+    tagline: "PRDs, User Flows & Stakeholder Alignment",
+    summary:
+      "Owning products 0-to-1 from discovery, requirements gathering, and user stories to Figma prototyping, UAT, and production rollout. Experienced working directly with founders, clients, and university leadership.",
     highlights: [
-      "Exhaustive PRDs with edge-case matrices, user journeys, and acceptance criteria",
-      "Rapid Figma wireframing to validate user experience prior to code execution",
-      "Direct stakeholder communication, backlog grooming, and Play Store release coordination",
+      "Clear PRDs, user stories, and prioritized sprint backlogs",
+      "Interactive prototypes and user flows in Figma, Stitch, and Pencil via MCP",
+      "Client scoping, walkthroughs, UAT sign-off, and Google Play release management",
     ],
-    badge: "Product Ownership",
+    badge: "0-to-1 Ownership",
   },
   {
     id: "architecture",
-    title: "Solution Architecture",
-    tagline: "Scalable Systems & Event Pipelines",
-    summary: "Designing robust, decoupled system architectures that scale gracefully under load. Structuring normalized cloud databases, webhook dispatchers, and state machine patterns.",
+    title: "AI Evaluation & Systems Architecture",
+    tagline: "Post-Training Harnesses & Cloud Design",
+    summary:
+      "Scaling frontier LLM post-training evaluations (SFT, RLHF, RLVR) across a 25-member team while architecting multi-tenant schemas, webhook pipelines, and automated verification harnesses.",
     highlights: [
-      "Predictable state management using BLoC and Riverpod reactive streams",
-      "Real-time sub-second synchronization via Firestore snapshot listeners",
-      "Resilient webhook processors with automated retries and zero packet loss",
+      "1,000+ coding and agentic tasks audited using Python, Docker, and Git harnesses",
+      "Verifiable rubric design, root-cause failure reports, and multimodal annotation",
+      "Multi-tenant isolation, RBAC, Cloud Firestore schemas, and defense-in-depth security",
     ],
-    badge: "Systems Design",
+    badge: "AI & Architecture",
   },
 ];
 
@@ -55,50 +59,50 @@ export const KEY_METRICS = [
   {
     id: "apps",
     number: "2",
-    suffix: "Store Apps Shipped",
-    label: "Live on Google Play Store",
-    detail: "Delivered FocusAce and Pantry Call from initial user journeys through live production store deployment.",
-    accentColor: "neon",
+    suffix: "Google Play Releases",
+    label: "Live Store Applications",
+    detail:
+      "Owned FocusAce and Pantry Call 0-to-1 from PRDs and Figma user flows through UAT and Google Play Store launch.",
   },
   {
-    id: "engineers",
+    id: "tasks",
+    number: "1,000+",
+    suffix: "Tasks Audited",
+    label: "Coding & Agentic Evaluations",
+    detail:
+      "Evaluated web apps, software applications, and 3D animations with verifiable rubrics and failure reports at Ethara AI.",
+  },
+  {
+    id: "team",
     number: "25",
-    suffix: "Engineers Directed",
-    label: "Cross-Functional Team Lead",
-    detail: "Directed 25 engineers and evaluators in frontier LLM post-training (SFT, RLHF, RLVR) workflows at Ethara AI.",
-    accentColor: "sunshine",
+    suffix: "Team Scale",
+    label: "SFT, RLHF & RLVR Workflows",
+    detail:
+      "Led post-training and multimodal agent evaluation workflows across a 25-member team of engineers and evaluators.",
   },
   {
     id: "clients",
     number: "10+",
-    suffix: "Client Prototypes",
-    label: "Production-Grade Builds",
-    detail: "Translated client requirements into optimized Android APKs and responsive Flutter prototypes.",
-    accentColor: "fiery",
+    suffix: "Production Builds",
+    label: "Client Android APKs",
+    detail:
+      "Converted 10+ client websites into production Android APKs with Figma UI flows and end-to-end release workflows.",
   },
   {
     id: "hackathon",
     number: "1st",
-    suffix: "Rank Winner",
-    label: "Smart India Hackathon",
-    detail: "Won first place out of 5 engineering squads for municipal grievance resolution platform (SIH25031).",
-    accentColor: "sunshine",
-  },
-  {
-    id: "functions",
-    number: "6",
-    suffix: "Cloud Functions",
-    label: "Serverless Event Webhooks",
-    detail: "Engineered scalable Node.js serverless functions on Firebase/GCP with automated GitHub Actions CI/CD.",
-    accentColor: "neon",
+    suffix: "SIH Internal Round",
+    label: "1st Place (2024 & 2025)",
+    detail:
+      "Placed 1st across all problem statements in the SIH 2024 internal round and 1st among 5 teams (SIH25031) in the SIH 2025 internal round at GD Goenka University.",
   },
   {
     id: "gpa",
-    number: "88.8%",
-    suffix: "B.Tech CSE",
-    label: "Academic Distinction",
-    detail: "Ranked in top academic tier across core algorithms, distributed systems, and databases at GD Goenka University.",
-    accentColor: "fiery",
+    number: "8.88",
+    suffix: "CGPA (88.8%)",
+    label: "B.Tech CSE · GD Goenka Univ.",
+    detail:
+      "Strong academic record across Software Engineering, DBMS, Data Structures & Algorithms, Operating Systems, and Computer Networks.",
   },
 ];
 
@@ -106,263 +110,381 @@ export const EXPERIENCE_LEDGER = [
   {
     company: "Ethara AI",
     role: "Software Engineer",
-    period: "May 2026 – Oct 2026",
+    period: "May 2026 - Oct 2026 · Gurugram, India",
     badge: "AI Post-Training & Evaluation",
-    summary: "Led technical coordination for a 25-person team evaluating frontier LLMs, synthesizing Supervised Fine-Tuning (SFT), Reinforcement Learning from Human Feedback (RLHF), and Reinforcement Learning with Verifiable Rewards (RLVR).",
+    summary:
+      "Led SFT, RLHF, and RLVR evaluation workflows across a 25-member team of engineers and evaluators while managing end-to-end verification harnesses in Python, Docker, and Git.",
     bullets: [
-      "Directed a cross-functional team of 25 engineers and evaluators in LLM post-training and multimodal model evaluation.",
-      "Evaluated model outputs for factuality, instruction adherence, reasoning coherence, and artifact detection using Python, Docker, and Git.",
-      "Established structured benchmark rubrics to mitigate hallucination, formatting drift, and jailbreak vulnerabilities.",
-      "Standardized reproducible Docker evaluation containers, accelerating triage and feedback cycles by 40%."
+      "Scaled frontier-model post-training and multimodal agent evaluations across a 25-member team of engineers and evaluators using Python, Docker, and Git verifier harnesses.",
+      "Audited and evaluated 1,000+ coding and agentic tasks across web applications, software systems, and 3D animations by authoring verifiable tasks and rubrics, building and testing software, and writing detailed root-cause failure reports.",
+      "Improved multimodal dataset quality for RLHF pipelines by detecting AI artifacts and performing high-precision image and video annotation against strict evaluation rubrics.",
     ],
-    techStack: ["Python", "Docker", "SFT Workflows", "RLHF / RLVR", "LLM Evaluation", "Git"],
-    metrics: "25 Engineers Directed · Zero Evaluation Regressions",
+    techStack: ["Python", "Docker", "Git", "SFT", "RLHF", "RLVR", "LLM Evaluation", "Rubric Design"],
+    metrics: "25-Member Team · 1,000+ Tasks Audited",
   },
   {
     company: "Webel.io Digitals by Sedawk Dynamics",
     role: "Flutter Developer Intern",
-    period: "Feb 2026 – Apr 2026",
-    badge: "Mobile Architecture & Store Release",
-    summary: "Owned mobile application engineering and client delivery, translating Figma wireframes into high-performance Flutter code and deploying two flagship apps to the Google Play Store.",
+    period: "Feb 2026 - Apr 2026 · Gurugram, India",
+    badge: "Mobile Products & Client Delivery",
+    summary:
+      "Owned two mobile products 0-to-1 through Google Play Store launch while leading client scoping, prototyping, and production Android releases.",
     bullets: [
-      "Delivered 2 production applications (FocusAce and Pantry Call) to the Google Play Store, managing state architecture (BLoC, Riverpod), API integrations, and store approval.",
-      "Managed direct client requirements, sprint backlog grooming, feature walkthroughs, and release milestones.",
-      "Packaged and optimized 10+ client mobile prototypes and builds with high-fidelity Flutter UI.",
-      "Created responsive interactive prototypes in Figma prior to writing production Dart code, streamlining client sign-offs."
+      "Owned 2 mobile products 0-to-1 (FocusAce and Pantry Call) from requirements gathering, user stories, backlog prioritization, and Figma user-flow alignment through UAT and Google Play Store launch.",
+      "Shipped production mobile interfaces using Flutter and Jetpack Compose UI with Firebase integration and end-to-end deployment.",
+      "Converted 10+ client websites into production Android APKs, managing Figma UI flows and complete release workflows.",
+      "Led client scoping, stakeholder walkthroughs, and prototype validation across 3 to 4 apps using Figma, Stitch, and Pencil via MCP.",
     ],
-    techStack: ["Flutter", "Dart", "BLoC Pattern", "Riverpod", "Google Play Console", "Figma", "REST APIs"],
-    metrics: "2 Live Play Store Apps · 10+ Client Prototypes",
+    techStack: ["Flutter", "Dart", "Jetpack Compose UI", "Firebase", "Figma", "Stitch", "Pencil via MCP", "Google Play Console"],
+    metrics: "2 Google Play Apps · 10+ Client APKs",
   },
   {
     company: "Hoffero",
     role: "Backend Developer Intern",
-    period: "Jan 2026 – Feb 2026",
-    badge: "Serverless & Event-Driven Webhooks",
-    summary: "Collaborated in an 8-engineer squad to deploy serverless event pipelines, restructure cloud database schemas, and process real-time WhatsApp webhook triggers.",
+    period: "Jan 2026 - Feb 2026 · Remote",
+    badge: "Serverless & Webhook Pipelines",
+    summary:
+      "Partnered daily with the founder and an 8-person team to ship production backend updates powering automated WhatsApp business workflows.",
     bullets: [
-      "Collaborated in an 8-engineer team on daily backend updates across Node.js, Firebase, and Google Cloud Platform.",
-      "Engineered and deployed 6 Firebase Cloud Functions with automated GitHub CI/CD workflows for WhatsApp webhook processing.",
-      "Redesigned Firestore collection schemas to support transactional data integrity across dynamic communication templates.",
-      "Implemented comprehensive error logging and retry mechanisms to maintain zero message loss during peak traffic bursts."
+      "Collaborated daily with the founder and an 8-person team on production backend releases using Node.js, Firebase, and Google Cloud Platform.",
+      "Developed and deployed 6 Firebase Cloud Functions to handle incoming webhook events and send dynamic WhatsApp messages.",
+      "Redesigned Cloud Firestore schemas to support 3 multi-template WhatsApp messaging flows in the production pipeline.",
     ],
-    techStack: ["Node.js", "Firebase Cloud Functions", "Google Cloud Platform", "Firestore", "WhatsApp Webhook API", "GitHub Actions"],
-    metrics: "6 Cloud Functions Deployed · 8-Engineer Squad",
+    techStack: ["Node.js", "Firebase Cloud Functions", "Cloud Firestore", "GCP", "Webhooks", "WhatsApp API"],
+    metrics: "6 Cloud Functions · 8-Person Team",
+  },
+  {
+    company: "GD Goenka University",
+    role: "Android Developer Intern & Solution Architect",
+    period: "Jan 2025 - Apr 2025 · Gurugram, India",
+    badge: "Solution Architecture & Android",
+    summary:
+      "Led a 4-person team to digitize manual university IT grievance workflows, reviewing wireframes, RBAC, and database architecture weekly with the Office of the CHRO.",
+    bullets: [
+      "Led a 4-person team as Android Developer and Solution Architect for the university's IT ticket management system and designed its database architecture.",
+      "Built the Android client in Java and XML (MVVM) with role-based access control (RBAC) and real-time API synchronization, replacing manual grievance reporting.",
+      "Collaborated weekly with the Office of the CHRO to translate requirements into a working design; received a Certificate of Appreciation from university leadership, with core ticketing and routing workflows adopted into the live web system.",
+    ],
+    techStack: ["Java", "XML", "Android SDK", "MVVM", "RBAC", "REST APIs", "Database Architecture"],
+    metrics: "4-Person Team · Adopted in Live System",
   },
 ];
 
 export const CASE_STUDIES = [
   {
     id: "focusace",
-    title: "FocusAce — Mobile Productivity Application",
-    subtitle: "Distraction-Free Habit Loop Architecture Shipped to Google Play Store",
-    tagline: "Live on Google Play Store",
+    title: "FocusAce: Privacy-First Offline Focus Launcher",
+    subtitle: "Zero-Tracking Offline Focus App Owned 0-to-1 Through Google Play Launch",
     playStoreUrl: "https://play.google.com/store/apps/details?id=io.webel.genmoksha&pcampaignid=web_share",
-    githubUrl: null,
-    isPrivateRepo: true,
     tag: "LIVE ON GOOGLE PLAY",
-    accent: "fiery",
     columns: {
-      marketGap: "Productivity applications frequently suffer from intrusive notifications and visual clutter. Users needing sustained focus required a distraction-free, tactile habit-tracking tool with offline capability.",
-      strategy: "Conducted user journey mapping and competitive feature audits. Prototyped low-cognitive-load mobile flows in Figma, finalizing critical pathways before writing Dart code to meet client release targets.",
-      architecture: "Structured with clean Flutter BLoC state separation. Built deterministic local persistence using reactive streams, guaranteeing zero race conditions during offline operation with lightweight audio soundscapes.",
-      proof: "Published and live on the Google Play Store (io.webel.genmoksha). Achieved 100% crash-free sessions across early releases with sub-50ms UI state transitions.",
+      marketGap:
+        "Many focus and productivity apps rely on cloud accounts, background tracking, or paid subscriptions. Users seeking distraction-free work needed a lightweight, offline-first alternative built around privacy.",
+      strategy:
+        "Owned the product end-to-end from initial scoping and PRDs through Figma user flows, UAT, and release. Structured the experience around Focus Sessions (supporting up to 5 selected apps) and configurable per-app time limits.",
+      architecture:
+        "Built for Android with Flutter, Jetpack Compose UI, and local on-device persistence to support offline operation and on-device usage analytics with zero external tracking.",
+      proof:
+        "Published and live on the Google Play Store as sole product and engineering owner from initial scoping through launch.",
     },
-    techStack: ["Flutter", "Dart", "BLoC Architecture", "Figma", "Google Play Console", "Local Storage"],
-    kpis: ["100% Crash-Free Initial Rollout", "Sub-50ms State Transitions", "Play Store ID: io.webel.genmoksha"],
+    techStack: ["Flutter", "Dart", "Jetpack Compose UI", "Local Persistence", "Figma", "Google Play Console"],
+    kpis: ["Live on Google Play", "Zero-Tracking & Offline-First", "Focus Sessions (Up to 5 Apps)"],
   },
   {
     id: "pantry-call",
-    title: "Pantry Call — Corporate Dispatch Platform",
-    subtitle: "Real-Time Intra-Office Hospitality & Inventory Queue System",
-    tagline: "Live Enterprise App on Google Play Store",
+    title: "Pantry Call: Workplace Service Request App",
+    subtitle: "Multi-Role Office Service & Real-Time Background Alert Platform",
     playStoreUrl: "https://play.google.com/store/apps/details?id=com.webelio.pantry&pcampaignid=web_share",
-    githubUrl: null,
-    isPrivateRepo: true,
-    tag: "ENTERPRISE PLAY STORE RELEASE",
-    accent: "neon",
+    tag: "LIVE ON GOOGLE PLAY",
     columns: {
-      marketGap: "Corporate offices and co-working environments often rely on fragmented chat groups or physical bell rings for hospitality orders, causing lost requests, lack of order history, and kitchen delays.",
-      strategy: "Designed a two-sided operational flow: an instant one-tap employee ordering interface paired with a real-time kitchen queue dashboard featuring audio alerts and status updates.",
-      architecture: "Developed in Flutter utilizing Riverpod dependency injection and Firestore real-time snapshot listeners. Implemented optimistic UI updates for instant perceived performance and FCM background push notifications.",
-      proof: "Actively deployed on Google Play Store (com.webelio.pantry). Eliminated manual ordering errors and reduced intra-office pantry fulfillment latency by 65%.",
+      marketGap:
+        "Workplace pantry operations often depend on manual follow-ups or informal messages, causing missed requests and poor visibility across employees, service staff, and administrators.",
+      strategy:
+        "Authored PRDs and aligned Figma user flows across Employee, Staff, and Admin roles, simplifying ordering into a single-tap request flow from UAT through Google Play Store launch.",
+      architecture:
+        "Engineered with Flutter and Firebase, implementing multi-tenant data isolation, role-based access workflows, and real-time background alerts to notify staff immediately.",
+      proof:
+        "Shipped live to the Google Play Store, replacing manual pantry follow-ups with structured, real-time workplace request tracking.",
     },
-    techStack: ["Flutter", "Riverpod", "Cloud Firestore", "FCM Notifications", "Google Play Console"],
-    kpis: ["65% Reduction in Request Latency", "Real-Time Firestore Sync", "Play Store ID: com.webelio.pantry"],
+    techStack: ["Flutter", "Dart", "Firebase", "Multi-Tenant Isolation", "Figma", "Google Play Console"],
+    kpis: ["Live on Google Play", "Employee, Staff & Admin Roles", "Real-Time Background Alerts"],
   },
   {
     id: "civic-sih",
-    title: "Civic Issue Resolution System",
-    subtitle: "Municipal Grievance Platform with Automated Incident Clustering",
-    tagline: "1st Rank Winner — Smart India Hackathon Internal Round SIH25031",
+    title: "Civic Issue Management System",
+    subtitle: "Hierarchical Civic Grievance & SLA Accountability Android Application (SIH25031)",
     playStoreUrl: null,
-    githubUrl: "https://github.com/Subodhkr2311",
-    isPrivateRepo: false,
-    tag: "1ST RANK SIH WINNER",
-    accent: "sunshine",
+    tag: "1ST PLACE · SIH 2025 INTERNAL ROUND",
     columns: {
-      marketGap: "Municipal grievance departments frequently struggle with duplicate complaints, unverifiable citizen locations, and lack of transparent escalation tracking for public resolutions.",
-      strategy: "Conceived a transparent grievance resolution workflow. Integrated tamper-proof photo geotags with an administrative dashboard offering automated category and department routing.",
-      architecture: "Full-stack architecture: Flutter mobile client connected to high-throughput Python FastAPI microservices. Integrated Google Maps API with spatial radius clustering to merge duplicate citizen reports within a 15-meter radius.",
-      proof: "Won 1st Rank out of 5 engineering teams in the Smart India Hackathon Internal Round SIH25031 for superior architecture, spatial clustering, and automated escalation logic.",
+      marketGap:
+        "Citizens lacked a transparent, structured channel to report civic issues and track resolution across administrative tiers for the Government of Jharkhand's civic reporting challenge (SIH25031).",
+      strategy:
+        "Designed a State, District, and Block hierarchy paired with SLA deadlines, public before-and-after photo proof, complainant-confirmed closure, and district cleanliness rankings.",
+      architecture:
+        "Built the native Android application in Java and XML, integrating Google Maps API for location-tagged reporting and automatic GPS routing, Cloud Firestore for tracking, and Google Cloud Storage for photo evidence.",
+      proof:
+        "Placed 1st ahead of 4 competing teams in the Smart India Hackathon 2025 internal round at GD Goenka University.",
     },
-    techStack: ["Flutter", "Python FastAPI", "Google Maps API", "Cloud Storage", "Cloud Firestore", "Spatial Clustering"],
-    kpis: ["1st Place out of 5 Competing Teams", "Automated Incident Clustering", "Tamper-Proof Geotag Audit"],
+    techStack: ["Java", "XML", "Android SDK", "Google Maps API", "Cloud Firestore", "Google Cloud Storage"],
+    kpis: ["1st in SIH 2025 Internal Round (5 Teams)", "State / District / Block GPS Routing", "Before/After Photo Proof & SLAs"],
   },
   {
     id: "llm-eval-studio",
-    title: "LLM Evaluation Studio & SFT Harness",
-    subtitle: "Automated Benchmark Matrix, Synthetic Generation & Artifact Detection",
-    tagline: "Independent AI Research & Evaluation Framework",
+    title: "LLM SFT & Eval Studio",
+    subtitle: "Zero-GPU Fine-Tuning Harness, Automated Scoring & Defense-in-Depth Stack",
     playStoreUrl: null,
-    githubUrl: "https://github.com/Subodhkr2311",
-    isPrivateRepo: false,
-    tag: "PERSONAL RESEARCH PROJECT",
-    accent: "fiery",
+    tag: "AI POST-TRAINING & EVALUATION",
     columns: {
-      marketGap: "Fine-tuning and evaluating generative AI models without automated benchmarking leads to catastrophic forgetting, instruction drift, subtle reasoning hallucination, and untracked prompt regressions.",
-      strategy: "Independently architected a modular evaluation harness that validates model outputs against strict rubrics: factual grounding, instruction compliance, multi-turn coherence, and unwanted artifact detection.",
-      architecture: "Containerized Python and Docker evaluation runners executing parallelized inference scoring. Implemented synthetic data generation pipelines for Supervised Fine-Tuning (SFT) and quantitative rubric scoring with visual regression reporting.",
-      proof: "Engineered as an independent research framework for modular model evaluation, automating benchmark scoring and catching reasoning hallucinations across prompt engineering iterations.",
+      marketGap:
+        "Iterating on Supervised Fine-Tuning (SFT) datasets and LLM evaluations often requires local GPUs, risks train-test data contamination, and exposes sensitive credentials without strong security guardrails.",
+      strategy:
+        "Created an accessible zero-GPU SFT fine-tuning and evaluation workflow combining automated benchmark scoring, train-test decontamination, and auto-generated Google Colab QLoRA training notebooks.",
+      architecture:
+        "Decoupled React and Python FastAPI stack integrated with Hugging Face API, Unsloth QLoRA, and Docker. Implemented ROUGE-L and Token F1 scoring alongside N-gram and SHA-256 train-test decontamination.",
+      proof:
+        "Engineered defense-in-depth security across the stack using ephemeral in-memory tokens, PII and secret auto-redaction, pre-commit secret scanning, CORS allowlists, and rate limiting.",
     },
-    techStack: ["Python", "FastAPI", "Docker", "SFT Workflows", "Evaluation Harness", "Benchmark Tooling"],
-    kpis: ["Independent Research Initiative", "Automated Hallucination Detection", "Deterministic Rubric Scoring"],
+    techStack: ["Python", "FastAPI", "React", "Hugging Face API", "Unsloth QLoRA", "Docker"],
+    kpis: ["ROUGE-L & Token F1 Scoring", "N-gram & SHA-256 Decontamination", "Defense-in-Depth Security"],
   },
 ];
 
 export const SDLC_STAGES = [
   {
     step: "01",
-    title: "Problem & Market Discovery",
+    title: "Problem & Product Discovery",
     badge: "Discovery",
-    description: "Conducting user inquiry, competitive feature audits, and quantifiable pain-point isolation before architecting solutions.",
-    deliverables: "Product Discovery Brief, Market Gap Analysis, User Personas",
+    description:
+      "Working directly with founders, clients, and stakeholders to isolate core user pain points, define KPIs, and validate scope before engineering begins.",
+    deliverables: "Problem Definition, Stakeholder Alignment, Success KPIs",
   },
   {
     step: "02",
-    title: "Product Specs & Figma Flows",
+    title: "PRDs & Interactive Flows",
     badge: "Specification",
-    description: "Translating business goals into detailed PRDs, edge-case matrices, and clickable high-fidelity Figma user journeys.",
-    deliverables: "Comprehensive PRDs, UI State Diagrams, Interactive Figma Prototypes",
+    description:
+      "Translating product goals into structured Product Requirements Documents, user stories, prioritized backlogs, and interactive prototypes.",
+    deliverables: "PRDs & User Stories, Backlog Prioritization, Figma / Stitch / Pencil Prototypes",
   },
   {
     step: "03",
-    title: "Solution Architecture",
+    title: "System & Data Architecture",
     badge: "Architecture",
-    description: "Selecting optimal database schemas, state management patterns (BLoC/Riverpod), and resilient API service contracts.",
-    deliverables: "Entity-Relationship Diagrams, Cloud Architecture, Schema Designs",
+    description:
+      "Designing normalized database schemas, role-based access control (RBAC), multi-tenant isolation, and resilient REST or webhook contracts.",
+    deliverables: "Database Schemas, RBAC & Multi-Tenant Design, API & Webhook Contracts",
   },
   {
     step: "04",
-    title: "Full-Stack & Mobile Development",
+    title: "Mobile & Full-Stack Engineering",
     badge: "Engineering",
-    description: "Writing clean, modular, production-ready code across Flutter, Dart, Node.js, Python, and React with disciplined git hygiene.",
-    deliverables: "Production Codebase, REST/FastAPI Endpoints, Clean State Layer",
+    description:
+      "Building maintainable applications across Flutter, Android (Java/XML, Jetpack Compose), Python FastAPI, Node.js, and React.",
+    deliverables: "Production Mobile & Web Apps, Cloud Functions, Clean State Management",
   },
   {
     step: "05",
-    title: "Testing & Quality Verification",
+    title: "Verification, UAT & AI Evals",
     badge: "Quality Assurance",
-    description: "Automated unit tests, API integration tests, LLM post-training rubric scoring, and security reviews across webhook endpoints.",
-    deliverables: "Test Coverage Reports, SFT/Benchmark Rubrics, Security Hardening",
+    description:
+      "Running user acceptance testing (UAT), defense-in-depth security checks, and automated LLM evaluation harnesses with verifiable rubrics and failure analysis.",
+    deliverables: "UAT Sign-Off, Security Hardening, Automated Eval Harnesses & Rubrics",
   },
   {
     step: "06",
     title: "Store & Cloud Deployment",
-    badge: "Release & Telemetry",
-    description: "Google Play Console release management, GCP/Firebase serverless deployment, GitHub Actions CI/CD pipelines, and telemetry monitoring.",
-    deliverables: "Google Play Store Releases, Serverless Cloud Deploys, Live Telemetry",
+    badge: "Release",
+    description:
+      "Managing end-to-end Google Play Console releases, production Android APK packaging, and cloud deployments on Firebase, GCP, Docker, Vercel, and Render.",
+    deliverables: "Google Play Releases, Cloud & Container Deploys, Live Production Workflows",
   },
 ];
 
 export const SERVICES = [
   {
-    id: "eng",
+    id: "mobile",
     code: "01",
-    title: "Mobile App Engineering (Flutter)",
-    headline: "Cross-Platform iOS & Android Apps Shipped to Production",
-    summary: "Architecting native-grade mobile experiences with deterministic BLoC/Riverpod state management. Handling full Google Play Console compliance, app bundling, and production store updates.",
-    deliverables: ["Cross-Platform Flutter/Dart Apps", "BLoC & Riverpod State Architectures", "Google Play Store Deployment & Compliance", "Offline Caching & Push Notifications"],
+    title: "Mobile App Engineering",
+    headline: "Flutter & Native Android Apps Built for Production",
+    summary:
+      "Building reliable mobile applications with Flutter, Dart, Java, XML, and Jetpack Compose UI, handling Firebase integration, local persistence, APK builds, and Google Play Console releases.",
+    deliverables: [
+      "Flutter & Jetpack Compose UI Apps",
+      "Native Android (Java / XML / MVVM)",
+      "Website-to-Android APK Conversion",
+      "Google Play Store Launch & Compliance",
+    ],
     badge: "Mobile Engineering",
   },
   {
     id: "tpm",
     code: "02",
-    title: "Technical Product Management",
-    headline: "0-to-1 Product Strategy, PRDs & Cross-Functional Engineering Delivery",
-    summary: "Bridging the gap between business leadership and engineering. Defining roadmaps, authoring crystal-clear specifications, and running high-velocity agile sprints that ship on schedule.",
-    deliverables: ["Product Requirements Documents (PRDs)", "Figma User Flow Prototyping", "Sprint Backlog Management", "Client Acceptance Walkthroughs"],
+    title: "Technical Product Ownership",
+    headline: "0-to-1 Product Discovery, PRDs & Stakeholder Delivery",
+    summary:
+      "Bridging product strategy and engineering execution. Defining PRDs, user stories, and sprint backlogs while validating interactive flows with stakeholders before development.",
+    deliverables: [
+      "Product Requirements Documents (PRDs)",
+      "User Stories & Backlog Prioritization",
+      "Figma, Stitch & Pencil Prototyping",
+      "UAT & Stakeholder Walkthroughs",
+    ],
     badge: "Product Ownership",
   },
   {
     id: "arch",
     code: "03",
-    title: "Solution Architecture & Cloud Systems",
-    headline: "Resilient Cloud Infrastructure, Microservices & Real-Time Event Webhooks",
-    summary: "Designing scalable, fault-tolerant system backbones. Structuring normalized database schemas (Firestore/PostgreSQL), serverless Cloud Functions, and webhook event listeners with sub-second response times.",
-    deliverables: ["Cloud Architecture Blueprints (GCP/Firebase)", "Event-Driven Webhook Pipelines", "Database Schema Optimization", "REST & FastAPI Service Contracts"],
+    title: "Backend & Cloud Architecture",
+    headline: "Serverless Pipelines, RBAC & Multi-Tenant Systems",
+    summary:
+      "Designing cloud backends and database schemas across Node.js, FastAPI, Firebase Cloud Functions, Cloud Firestore, PostgreSQL, and MongoDB with clean access control.",
+    deliverables: [
+      "Firebase Cloud Functions & Webhooks",
+      "Firestore, PostgreSQL & MongoDB Schemas",
+      "RBAC & Multi-Tenant Isolation",
+      "REST APIs & FastAPI Services",
+    ],
     badge: "Systems Architecture",
   },
   {
     id: "fullstack",
     code: "04",
     title: "Full-Stack Web Development",
-    headline: "High-Performance React & Node.js Applications",
-    summary: "Building fast web applications, admin portals, and interactive dashboards using modern React, Tailwind CSS, Vite, and Node.js with clean API integrations.",
-    deliverables: ["Modern React & Vite Architectures", "Tailwind CSS Design Systems", "Node.js & FastAPI Backends", "CI/CD Pipeline Automation"],
+    headline: "Responsive React & Python / Node.js Applications",
+    summary:
+      "Developing responsive web interfaces and decoupled full-stack tools using React, Tailwind CSS, FastAPI, and Node.js with practical security controls.",
+    deliverables: [
+      "React & Tailwind CSS Interfaces",
+      "Decoupled FastAPI / Node.js Backends",
+      "Security Guardrails & Rate Limiting",
+      "Docker, Vercel & Render Deployments",
+    ],
     badge: "Full-Stack Web",
   },
   {
     id: "ai",
     code: "05",
-    title: "Applied AI & Evaluation Harnesses",
-    headline: "Automated Benchmarking, Post-Training Rubrics & Agent Testing",
-    summary: "Setting up evaluation infrastructure for LLMs and generative agents. Mitigating hallucinations, tracking instruction-following drift, and orchestrating supervised fine-tuning workflows.",
-    deliverables: ["SFT & LLM Evaluation Harnesses", "Automated Hallucination Detection", "Dockerized Benchmark Environments", "Multi-Turn Quality Scoring"],
-    badge: "Applied AI",
+    title: "AI Post-Training & LLM Evaluation",
+    headline: "SFT, RLHF, RLVR & Automated Evaluation Harnesses",
+    summary:
+      "Designing verifiable coding and agentic evaluation rubrics, conducting root-cause failure analysis, performing multimodal annotation, and building automated SFT evaluation pipelines.",
+    deliverables: [
+      "SFT, RLHF & RLVR Evaluation Workflows",
+      "Python, Docker & Git Verifier Harnesses",
+      "Verifiable Rubrics & Failure Analysis",
+      "Multimodal Image & Video Annotation",
+    ],
+    badge: "Applied AI & Evals",
+  },
+];
+
+export const SKILL_GROUPS = [
+  {
+    category: "AI, Post-Training & Evaluation",
+    items: [
+      "SFT",
+      "RLHF",
+      "RLVR",
+      "Unsloth QLoRA",
+      "LLM Eval (ROUGE-L, Token F1)",
+      "RAG",
+      "Agentic Workflows",
+      "MCP",
+      "Rubric Design",
+      "LLM-as-a-Judge",
+      "Failure Analysis",
+      "Multimodal Annotation",
+    ],
+  },
+  {
+    category: "Mobile & Frontend",
+    items: [
+      "Flutter",
+      "Dart",
+      "Android SDK",
+      "Java",
+      "XML",
+      "Jetpack Compose UI",
+      "MVVM",
+      "Provider / Riverpod / BLoC / GetX",
+      "React",
+      "JavaScript",
+      "Play Store Release",
+    ],
+  },
+  {
+    category: "Backend, Databases & Cloud",
+    items: [
+      "Python",
+      "FastAPI",
+      "Node.js",
+      "REST APIs",
+      "Webhooks",
+      "Firebase Cloud Functions",
+      "Cloud Firestore",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "GCP",
+      "Docker",
+      "RBAC & Multi-Tenant",
+    ],
+  },
+  {
+    category: "Product, Design & Harnesses",
+    items: [
+      "PRDs & User Stories",
+      "Backlog Prioritization",
+      "Figma",
+      "Stitch & Pencil (MCP)",
+      "KPIs & Power BI",
+      "Jira & Agile SDLC",
+      "UAT",
+      "Git & GitHub",
+      "Claude Code / Codex / Cursor",
+      "Postman",
+    ],
   },
 ];
 
 export const EDUCATION = [
   {
-    institution: "GD Goenka University, Gurugram",
-    degree: "Bachelor of Technology in Computer Science & Engineering",
-    period: "Sep 2022 – Jun 2026",
-    score: "88.8% Aggregate Score",
-    details: "High Academic Distinction. Core coursework in Data Structures & Algorithms, Distributed Systems, Database Management Systems, Object-Oriented Analysis, and Artificial Intelligence.",
-  },
-  {
-    institution: "B.S.S. College, Supaul",
-    degree: "Senior Secondary (Class XII) — Physics, Chemistry, Mathematics",
-    period: "Completed 2022",
-    score: "68.8% Academic Record",
-    details: "Focused scientific rigor, analytical problem solving, and foundations in mathematics and computer science.",
-  },
-  {
-    institution: "R.S.M. Public School, Supaul",
-    degree: "Secondary School Examination (Class X)",
-    period: "Completed 2020",
-    score: "82.0% Academic Record",
-    details: "Distinction in Mathematics and Sciences. Active participation in regional science exhibitions and algorithmic puzzles.",
+    institution: "GD Goenka University, Gurugram, Haryana",
+    degree: "B.Tech in Computer Science & Engineering",
+    period: "Sep 2022 - Jun 2026",
+    score: "CGPA: 8.88 / 10.0 (88.8%)",
+    details:
+      "Relevant Coursework: Software Engineering, Database Management Systems, Data Structures & Algorithms, Operating Systems, Computer Networks.",
   },
 ];
 
 export const HONOURS = [
   {
-    title: "1st Rank Winner — Smart India Hackathon (Internal Round SIH25031)",
-    issuer: "Ministry of Education & Govt. of Jharkhand Challenge",
+    title: "1st Place: Smart India Hackathon 2024 (Internal Round)",
+    issuer: "GD Goenka University",
     date: "2024",
-    description: "Awarded 1st place among competing engineering squads for designing a civic grievance resolution system with automated spatial clustering and evidence verification.",
+    description:
+      "Ranked 1st overall across all problem statements in the university's Smart India Hackathon 2024 internal round.",
   },
   {
-    title: "Appreciation Certificate for IT Complaint Management System",
-    issuer: "GD Goenka University Administration",
-    date: "2024",
-    description: "Commended by university leadership for engineering a campus-wide IT grievance routing system that reduced equipment repair resolution lag by 45%.",
+    title: "1st Place: Smart India Hackathon 2025 Internal Round (SIH25031)",
+    issuer: "GD Goenka University · Govt. of Jharkhand Challenge",
+    date: "2025",
+    description:
+      "Placed 1st ahead of 4 competing teams in the university's SIH 2025 internal round for designing a hierarchical civic issue reporting and SLA accountability Android system.",
   },
   {
-    title: "3rd Rank Best Performer in Coding Bootcamp",
-    issuer: "Algorithmic Excellence & Full-Stack Intensive",
-    date: "2023",
-    description: "Recognized among top 3 finishers out of 100+ participating engineering candidates for speed, algorithmic elegance, and architectural completeness in timed sprint challenges.",
+    title: "Certificate of Appreciation: IT Complaint Management System",
+    issuer: "GD Goenka University Leadership",
+    date: "2025",
+    description:
+      "Commended by university leadership for architecting and developing the IT grievance system, with core ticketing workflows adopted into the live web system.",
+  },
+  {
+    title: "3rd Rank (Best Performer): Coding Bootcamp & NPTEL Elite",
+    issuer: "GD Goenka University & NPTEL",
+    date: "Certification",
+    description:
+      "Awarded 3rd rank as Best Performer in the university coding bootcamp and earned NPTEL Elite certification in Practical Cyber Security.",
   },
 ];
